@@ -1,0 +1,33 @@
+[project]
+name = "ml-project"
+version = "0.1.0"
+requires-python = ">=3.11,<3.12"
+
+# minimal runtime deps (optional, can be empty for ML projects)
+dependencies = []
+
+[dependency-groups]
+
+ml = [
+    "torch==2.4.*",
+    "torchvision==0.19.*",
+    "tensorflow==2.16.*",
+    "keras==3.5.*",
+    "scikit-learn==1.5.*",
+    "matplotlib==3.8.*",
+]
+
+data = [
+    "numpy>=1.26.4",
+    "pandas>=3.0.2",
+]
+
+notebook = [
+    "notebook==7.2.*",
+    "jupyterlab==4.2.*"
+]
+
+#dev = [
+#    "ipython",
+#    "pytest"
+#]

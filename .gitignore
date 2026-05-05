@@ -1,0 +1,158 @@
+############################
+# 🔧 General
+############################
+*.log
+*.tmp
+*.swp
+*.bak
+*.pid
+*.seed
+
+############################
+# 🧠 Python
+############################
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+dist/
+.eggs/
+*.egg-info/
+*.egg
+
+# Virtual environments
+venv/
+.env/
+.venv/
+ENV/
+env/
+env.bak/
+venv.bak/
+
+############################
+# 📦 Dependency managers
+############################
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Poetry
+poetry.lock
+
+# Pipenv
+Pipfile.lock
+
+############################
+# 🧪 Jupyter / Notebooks
+############################
+.ipynb_checkpoints/
+
+############################
+# 🤖 ML / AI specific
+############################
+
+# Datasets (often large)
+data/
+datasets/
+*.csv
+*.tsv
+*.parquet
+*.h5
+*.hdf5
+
+# Models / checkpoints
+models/
+checkpoints/
+*.ckpt
+*.pt
+*.pth
+*.onnx
+*.pb
+*.joblib
+*.pkl
+
+# TensorBoard logs
+runs/
+logs/
+tensorboard/
+
+# Experiment tracking
+mlruns/
+wandb/
+wandb_logs/
+
+############################
+# ⚡ Framework-specific
+############################
+
+# PyTorch
+*.pt
+*.pth
+
+# TensorFlow
+*.pb
+*.ckpt
+checkpoint
+
+# Hugging Face
+.cache/huggingface/
+transformers_cache/
+
+############################
+# 💻 IntelliJ IDEA / PyCharm
+############################
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+
+############################
+# 🧰 VS Code (optional)
+############################
+.vscode/
+
+############################
+# 🖥 OS files
+############################
+.DS_Store
+Thumbs.db
+
+############################
+# 🔒 Secrets / configs
+############################
+.env
+*.env
+secrets.json
+credentials.json
+
+############################
+# 📊 Misc
+############################
+coverage/
+htmlcov/
+.tox/
+.cache/
+*.cfg
+bin/
+etc/
+lib/
+.lock
+share/
+
+############################
+# 🐳 Docker
+############################
+*.tar
+*.gz
+
+############################
+# 🚀 Optional: keep structure
+############################
+# Keep empty folders
+!.gitkeep
